@@ -5,15 +5,15 @@ Original theme: <https://github.com/catppuccin/nvim>
 
 ## Installation
 
-- lazy.nvim
+### lazy.nvim
 
-  ```lua
-  return {
-      "xxyrnn/catppuccin.nvim",
-      lazy = false,
-      priority = 1000,
-      config = function()
-          vim.cmd.colorscheme("catppuccin")
-      end
-  }
-  ```
+```lua
+return {
+    "xxyrnn/catppuccin.nvim",
+    lazy = false,
+    priority = 1000,
+    config = function()
+        vim.cmd.colorscheme("catppuccin")
+    end
+}
+```
